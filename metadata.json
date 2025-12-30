@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ريدر أليرت - Rider Alert",
+  "description": "نظام إنذار عالمي وتتبع جغرافي فوري للمخاطر الطرقية مع لوحة تحكم إدارية.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
